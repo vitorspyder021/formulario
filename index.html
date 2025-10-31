@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+    <link rel="shortcut icon" href="assets/marcio.jpg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Formulário de Cadastro</h1>
+    </header>
+
+    <main>
+        <form>
+            <fieldset>
+                <legend>Informações pessoais</legend>
+
+                    <div>
+                        <label for="nome-completo">Nome completo:</label>
+                        <input type="text" placeholder="Digite seu nome..." id="nome-completo" required maxlength="50" minlength="5">
+                    </div>
+
+                    <div>
+                        <label for="cpf">CPF:</label>
+                        <input type="number" placeholder="Digite seu CPF..." id="cpf" required min="10000000000">
+                    </div>
+
+                    <div>
+                        <label for="email">E-mail:</label>
+                        <input type="email" placeholder="Digite seu e-mail..." id="email" required>
+                    </div>
+
+                    <div>
+                        <label for="senha">Senha:</label>
+                        <input type="password" placeholder="Digite sua senha..." id="senha" required>
+                    </div>
+
+                    <div>
+                        <label for="foto">Foto de perfil:</label>
+                        <input type="file" id="foto" accept=".jpg,.img,.jpeg">
+                    </div>
+
+                    <div>
+                        <label for="data">Data de nascimento:</label>
+                        <input type="date" id="data" max="2007-07-21">
+                    </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Gostos pessoais</legend>
+
+                <div>
+                    <label for="cor">Cor preferida</label>
+                    <input type="color" id="cor">
+                </div>
+
+                <div class="checkbox">
+                    <h2>Escolha seus estilos musicais preferidos:</h2>
+
+                    <div>
+                        <input type="checkbox" id="funk">
+                        <label for="funk">Funk</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="pagode">
+                        <label for="pagode">Pagode</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="trap">
+                        <label for="trap">Trap</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="sertanejo">
+                        <label for="sertanejo">Sertanejo</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="rap">
+                        <label for="rap">Rap</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="rock">
+                        <label for="rock">Rock</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="outros">
+                        <label for="outros">Outros</label>
+                    </div>
+                </div>
+
+                <div class="radio">
+                    <h2>Você prefere doce, salgado ou ambos?</h2>
+
+                    <div>
+                        <input type="radio" id="doce" name="gosto">
+                        <label for="doce">Doce</label>
+                    </div>
+                    
+                    <div>
+                        <input type="radio" id="salgado" name="gosto">
+                        <label for="salgado">Salgado</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="ambos" name="gosto">
+                        <label for="ambos">Ambos</label>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="tamanho">Tamanho de camisa:</label>
+                    <select name="tamanho" id="tamanho">
+                        <option value="PP">PP</option>
+                        <option value="P">P</option>
+                        <option value="M">M</option>
+                        <option value="G">G</option>
+                        <option value="GG">GG</option>
+                        <option value="XG">XG</option>
+                        <option value="XXG">XXG</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="descricao">Faça uma breve descrição sobre você:</label>
+                    <textarea name="descricao" id="descricao" cols="30" rows="10"></textarea>
+                </div>
+            </fieldset>
+
+            <button>Enviar</button>
+        </form>
+    </main>
+</body>
+</html>
